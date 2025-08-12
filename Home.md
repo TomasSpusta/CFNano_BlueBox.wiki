@@ -4,5 +4,5 @@ Ceitec BUT Core Facility BlueBox guide.
 ***
 [Hardware preparation instructions](Hardware)
 ***
-[Assembly guide](Assembly)
+[Assembly instructions](Assembly)
 
